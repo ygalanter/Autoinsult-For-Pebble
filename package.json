@@ -1,0 +1,44 @@
+{
+  "name": "autoinsult",
+  "author": "Yuriy Galanter",
+  "version": "2.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "scripts": {
+    "postinstall": "python3 tools/patch_pebblejs_reso.py"
+  },
+  "dependencies": {
+    "pebblejs": "^1.0.0"
+  },
+  "pebble": {
+    "displayName": "Autoinsult for Pebble",
+    "uuid": "3ec39a82-ad51-4cd6-b7d0-71c37075aa42",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite"
+    ],
+    "watchapp": {
+      "hiddenApp": false,
+      "watchface": false
+    },
+    "messageKeys": [
+      "dummy"
+    ],
+    "resources": {
+      "media": [
+        {
+          "file": "images/insult.png",
+          "menuIcon": true,
+          "name": "IMAGES_INSULT_PNG",
+          "type": "bitmap"
+        }
+      ]
+    }
+  }
+}

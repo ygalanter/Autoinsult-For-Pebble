@@ -10,3 +10,13 @@ Select insult style from
 Based on data from autoinsult.com
 
 =====================
+
+Modern Rebble SDK build:
+
+```sh
+pebble build
+pebble install --phone PHONE_IP
+```
+
+The app now builds as a C Pebble app that hosts the `pebblejs` compatibility
+package. Supported targets are Aplite, Basalt, Chalk, and Diorite.
